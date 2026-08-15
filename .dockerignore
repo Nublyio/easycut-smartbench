@@ -1,0 +1,8 @@
+# Hold build-konteksten slank for docker/Dockerfile (Nivå 1 UI-image).
+.git
+.claude
+brain
+docs
+docker
+*.pyc
+__pycache__
